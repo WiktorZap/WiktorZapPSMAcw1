@@ -1,16 +1,32 @@
 #include <stdio.h>
 
 int main(void) {
-	char a = -15;
-	char b = -10;
+	int a = 3, b = 4, c = 5;
+	if (a>0 && b>0 && c>0)
+	{
+		if (a + b > c) {
+			if (a + c > b) {
+				if (b + c > a) {
+					printf("z dlugosci tych bokow mozna stworzyc trojkat");
+				
+				}
+				else
+				{
+					printf("boki nie moga byc ujemne");
+				}
+			}
+			else
+			{
+				printf("z³e boki");
+			}
+		}
+		else
+		{
+			printf("boki nie moga byc ujemne");
+		}
+	}
 
-	if (a>b)
-	{
-		printf("wow, racja, a jest wieksze od b");
-	}
-	else
-	{
-		printf("cos jest nie tak");
-	}
+
+
 	return 0;
 }
