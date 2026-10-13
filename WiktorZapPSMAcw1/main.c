@@ -1,14 +1,16 @@
 #include <stdio.h>
 
 int main(void) {
-	char a = 'A';
-	unsigned char u = 10;
-	int b = -500;
-	unsigned int x = 65000;
-	long c = -2 * 10 ^ 7;
-	unsigned long y = 429000000;
+	char a = -15;
+	char b = -10;
 
-	printf("%c %d %d %d %d %d", a, u, b, x, c, y);
-
+	if (a>b)
+	{
+		printf("wow, racja, a jest wieksze od b");
+	}
+	else
+	{
+		printf("cos jest nie tak");
+	}
 	return 0;
 }
