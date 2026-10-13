@@ -2,11 +2,13 @@
 
 int main(void) {
 	char a;
-	int liczba =15;
+	int b = 20;
+	int liczba =67;
 
 	a = 'A';
 
-	printf("Znak to %c \n",a);
-	printf("liczba to %d", liczba);
+	printf("Znak a = %c, liczba b = %d \n",a,b);
+	printf("%d : %o : %x \n", liczba, liczba, liczba);
+	printf("%d : %04o : %#x", liczba, liczba, liczba);
 	return 0;
 }
