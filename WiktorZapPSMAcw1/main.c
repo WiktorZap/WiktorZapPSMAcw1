@@ -1,32 +1,27 @@
 #include <stdio.h>
 
-int main(void) {
-	int a = 3, b = 4, c = 5;
-	if (a>0 && b>0 && c>0)
+int main() {
+	int a = 3;
+	int b = 0x05;
+	int c = (1 << 2);
+
+	if (a > 0 && b > 0 && c > 0)
 	{
-		if (a + b > c) {
-			if (a + c > b) {
-				if (b + c > a) {
-					printf("z dlugosci tych bokow mozna stworzyc trojkat");
-				
-				}
-				else
-				{
-					printf("boki nie moga byc ujemne");
-				}
-			}
-			else
-			{
-				printf("z³e boki");
-			}
+		printf("boki sa wieksze od zera i ...");
+		if (a * a + b * b == c * c || b*b+c*c==a*a || a*a +c*c==b*b)
+		{
+			printf("mozna z tych bokow stworzyc trojkat prostokatny");
+
 		}
 		else
+			printf("nie mozna stworzyc z tego trojkata prostokatnego");
 		{
-			printf("boki nie moga byc ujemne");
+
 		}
+	
 	}
 
-
-
+	else
+		printf("boki sa mniejsze badz rowne zero");
 	return 0;
 }
