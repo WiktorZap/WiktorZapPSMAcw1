@@ -1,27 +1,37 @@
 #include <stdio.h>
 
 int main() {
-	int a = 3;
-	int b = 0x05;
-	int c = (1 << 2);
-
-	if (a > 0 && b > 0 && c > 0)
-	{
-		printf("boki sa wieksze od zera i ...");
-		if (a * a + b * b == c * c || b*b+c*c==a*a || a*a +c*c==b*b)
-		{
-			printf("mozna z tych bokow stworzyc trojkat prostokatny");
-
-		}
-		else
-			printf("nie mozna stworzyc z tego trojkata prostokatnego");
-		{
-
-		}
 	
+	int liczba = -1;
+	
+	switch (liczba)
+	{case -2:
+		printf("-2 jest liczba ujemna parysta");
+		break;
+	
+	case -1:
+		printf("-1 jest liczba ujemna nieparysta");
+		break;
+	
+	case 0:
+		printf("0 to 0");
+		break;
+	
+	case 1:
+		printf("1 jest liczba dodatnia nieparysta");
+		break;
+	
+	case 2:
+		printf("2 jest liczba dodatnia parysta i pierwsza");
+		break;
+	
+	case 3:
+		printf("3 jest liczba dodatnia nieparysta i pierwsza");
+		break;
+	
+	default:
+		printf("poda³es liczbe spoza zakresu <-2:3>");
+		break;
 	}
-
-	else
-		printf("boki sa mniejsze badz rowne zero");
 	return 0;
 }
