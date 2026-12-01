@@ -1,22 +1,17 @@
 #include <stdio.h>
-//prototyp
-void nazwaFunkcji();
-int funkcja();
 
+void funkcja();
 
 int main() {
-	//wywo³anie
-	nazwaFunkcji();
-	int wynik = funkcja();
-	char wyn = funkcja2(2, 'a');
+	//wywo³anie funkcji
+	funkcja();
 
-	
 	return 0;
 }
 
-//definicja - co jest w funkcji
+//definicja funkcji - co jest w srodku
 
-int funkcja() {
-
-
+void funkcja() {
+	char tekst[] = "jakis tekst";
+	printf("%s\n", tekst);
 }
