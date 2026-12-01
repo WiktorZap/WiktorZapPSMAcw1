@@ -1,30 +1,22 @@
 #include <stdio.h>
+//prototyp
+void nazwaFunkcji();
+int funkcja();
+
 
 int main() {
-	int i = 1;
-	while (i<=10)
-	{
-		printf(" %d\n", i*i);
-		i++;
-	}
+	//wywo³anie
+	nazwaFunkcji();
+	int wynik = funkcja();
+	char wyn = funkcja2(2, 'a');
 
-	i = 1;
-	do
-	{
-		printf(" %d\n", i*i);
-		i++;
-	} while (i <= 10);
-
-	i = 1;
-	for (size_t i = 0; i < length; i++)
-	{
-
-	}
-	
-	
-	
-	
-	
 	
 	return 0;
+}
+
+//definicja - co jest w funkcji
+
+int funkcja() {
+
+
 }
