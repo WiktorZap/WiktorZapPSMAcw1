@@ -1,23 +1,30 @@
 #include <stdio.h>
+#define rozmiar 5
 
-//wprowadzenie funkcji
-int kwadrat(int a, int *pole, int *obwod);
-
+int FTablica (int tab[rozmiar][3]) { //funkcja do wype³niania tablicy wartoœciami boków, pól i obwodów
+	for (int i = 0; i < rozmiar; i++) {
+		tab[i][0] = i + 1;
+		tab[i][1] = (i + 1) * (i + 1);
+		tab[i][2] = 4 * (i + 1);
+	}
+	return 0;
+}
+int kwadrat(int a, int* pole, int* obwod) { //funkcja obliczaj¹ca pole i obwód kwadratu a znak * oznacza, ¿e przekazujemy adres zmiennej, a nie jej wartoœæ
+	*pole = a * a;
+	*obwod = 4 * a;
+	return 0;
+}
 
 int main() {
 	int a = 2;
 	int pole, obwod;	
-	kwadrat(a, &pole, &obwod);
-	printf("Pole kwadratu o boku %d wynosi: %d\n", a, pole);
-	printf("Obwód kwadratu o boku %d wynosi: %d\n", a, obwod);
+	kwadrat(a, &pole, &obwod); //wywo³anie funkcji i przekazanie adresów zmiennych pole i obwod
+	
+	FTablica(); //wywo³anie funkcji wype³niaj¹cej tablicê
 
+	printf("Tabela kwadratow i obwodow:\n"); 
+	for (int i = 0; i < rozmiar; i++) { //wyœwietlenie tabeli i jej zawartoœci
+		printf("Bok: %d Pole: %d Obwod: %d\n", tab[i][0], tab[i][1], tab[i][2]);
+	}
 	return 0;
-}
-
-//definicja funkcji - co jest w srodku
-
-int kwadrat(int a, int *pole, int *obwod) {
-	*pole = a * a;
-	*obwod = 4 * a;
-	return 0;	
 }
