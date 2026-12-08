@@ -1,17 +1,34 @@
 #include <stdio.h>
 
-void funkcja();
+
+
+int a, b, c, suma;
+//wprowadzenie funkcji
+int POLICZ();
+int WYSWIETL();
+
+
 
 int main() {
+	a = 1;
+	b = 2;
+	c = 3;
+
 	//wywo³anie funkcji
-	funkcja();
+	POLICZ();
+	WYSWIETL();
+
 
 	return 0;
 }
 
 //definicja funkcji - co jest w srodku
 
-void funkcja() {
-	char tekst[] = "jakis tekst";
-	printf("%s\n", tekst);
+int POLICZ() {
+	suma = a + b + c;
+	return suma;
+}
+
+int WYSWIETL() {
+	printf("%d\n", suma);
 }
