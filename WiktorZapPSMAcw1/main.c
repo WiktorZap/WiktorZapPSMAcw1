@@ -1,34 +1,23 @@
 #include <stdio.h>
 
-
-
-int a, b, c, suma;
 //wprowadzenie funkcji
-int POLICZ();
-int WYSWIETL();
-
+int kwadrat(int a, int *pole, int *obwod);
 
 
 int main() {
-	a = 1;
-	b = 2;
-	c = 3;
-
-	//wywo³anie funkcji
-	POLICZ();
-	WYSWIETL();
-
+	int a = 2;
+	int pole, obwod;	
+	kwadrat(a, &pole, &obwod);
+	printf("Pole kwadratu o boku %d wynosi: %d\n", a, pole);
+	printf("Obwód kwadratu o boku %d wynosi: %d\n", a, obwod);
 
 	return 0;
 }
 
 //definicja funkcji - co jest w srodku
 
-int POLICZ() {
-	suma = a + b + c;
-	return suma;
-}
-
-int WYSWIETL() {
-	printf("%d\n", suma);
+int kwadrat(int a, int *pole, int *obwod) {
+	*pole = a * a;
+	*obwod = 4 * a;
+	return 0;	
 }
